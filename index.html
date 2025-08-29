@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intermediate Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Contact Form -->
+        <div class="form-section">
+            <h3>Contact Form</h3>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <span id="error" class="error"></span>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+        <!-- Responsive Layout -->
+        <div class="layout">
+            <div class="nav">Navigation</div>
+            <div class="content">
+                <div>Content 1</div>
+                <div>Content 2</div>
+            </div>
+        </div>
+
+        <!-- Dynamic To-Do List -->
+        <div class="todo-section">
+            <h3>To-Do List</h3>
+            <input type="text" id="taskInput" placeholder="Add task">
+            <button onclick="addTask()">Add</button>
+            <ul id="taskList"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
